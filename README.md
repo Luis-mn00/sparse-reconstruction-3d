@@ -1,8 +1,10 @@
 # 3D Diffusion-based sparse data reconstruction
 
+![Reconstruction example](generated_plots/title.png)
+
 This repository contains code for Physics Informed Generative Models for Sparse Data Reconstruction and Super-Resolution in 3D Turbulent Flows. Two test cases are considered: isotropic turbulence from the JHTDB, and a 3D channel flow.
 
-This code is the implementation of the 3D framework presented in our article "Guiding diffusion models to reconstruct flow fields from sparse data" [arxiv](https://arxiv.org/abs/2510.19971v1)
+This code is the implementation of the 3D framework presented in our article "Guiding diffusion models to reconstruct flow fields from sparse data" [arxiv](https://arxiv.org/abs/2510.19971v1).
 
 ## Data
 
@@ -12,7 +14,7 @@ The 3D channel data can be obtained directly using the solver from this [link](h
 
 ## Model
 
-Everything related to the used model is inside the folder `src` using the hybrid CNN-Transformer model P3D from this [work](https://ge.in.tum.de/2025/09/16/introducing-p3d-the-3d-pde-transformer-architecture/). 
+Everything related to the used model is inside the folder `src` using the hybrid CNN-Transformer P3D model from this [work](https://ge.in.tum.de/2025/09/16/introducing-p3d-the-3d-pde-transformer-architecture/). 
 
 ## Usage
 
