@@ -6,6 +6,9 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Ignore VS files
+.vscode/
+
 # Ignore data files
 *.pt
 *.npz
