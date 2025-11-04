@@ -1,0 +1,31 @@
+# Ignore training logs
+*.log
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore data files
+*.pt
+*.npz
+*.npy
+*.vtk
+*.vti
+
+# Ignore model files
+*.pth
+
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore wandb files
+wandb
+
+# Ignore these files
+test.py
